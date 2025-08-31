@@ -1,0 +1,37 @@
+<html>
+<head><title></title>
+<style>
+#inform{margin-left: 10px; width: 700px;}
+.in-container{border: 3px dashed lime; height:200px; width:100%; display: flex; Justify-content: center; align-items: center; flex-direction: column;}
+#name,#mob{Width: 500px;}
+#add-button{margin-top: 10px;}
+</style>
+</head>
+<body>
+<div class="in-container">
+<table id="inform" border="2" bordercolor="green" cellpadding="5">
+<form>
+<tr><td><label for = "name">Enter Your Name</label></td><td><input type="text" id="name" placeholder="Enter Your Name"</td></tr>
+<tr><td><label for = "mob">Enter Your Number</label></td><td><input type="text" id="mob" placeholder="Enter Your Number"</td></tr>
+</form>
+</table>
+<button id="add-button" onclick ="addnow()">ADD</button>
+</div>
+<div class="out-container" >
+<table id="outform" border="3" bordercolor="red">
+<tr><th>Name</th><th>Number</th></tr>
+<tr><td></td><td></td></tr>
+</table>
+</div>
+</body>
+<script>
+function addnow(){
+let name1 = document.getElementById("name");
+let num1 = document.getElementById("num");
+let table1 = document.getElementById("out-form");
+let row = table.insertRow(-1);
+let col1 = row.insertCell(0);
+let col2 = row,insertCell(1);
+}
+</script>
+</html>
